@@ -1,0 +1,8 @@
+header {
+    padding: 10px;
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
